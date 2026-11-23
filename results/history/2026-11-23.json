@@ -1,0 +1,143 @@
+{
+  "generated": "2026-11-23",
+  "results": [
+    {
+      "id": "ublock-origin-lite",
+      "name": "uBlock Origin Lite",
+      "safari_version": "27.2",
+      "macos": "26.7.2",
+      "active_normal": [
+        0,
+        25
+      ],
+      "active_webdriver": [
+        25,
+        25
+      ],
+      "blocking_source": "WebDriver",
+      "network_blocked": 25,
+      "network_reachable": 25,
+      "network_block_pct": 100,
+      "cosmetic_hidden": 0,
+      "cosmetic_total": 10,
+      "cosmetic_pct": 0,
+      "no_breakage": true,
+      "missed": [],
+      "load_baseline": 661.0,
+      "load_ext": 620.0,
+      "sites_compared": 2,
+      "ads_baseline": 62.5,
+      "ads_ext": 1.5,
+      "requests_baseline": 190.5,
+      "requests_ext": 96.5,
+      "transfer_baseline": 149.5,
+      "transfer_ext": 223.0,
+      "visible_ads_baseline": 10.5,
+      "visible_ads_ext": 2.0,
+      "load_delta_pct": -6.2,
+      "ads_reduction_pct": 97.6,
+      "visible_ads_reduction_pct": 81.0,
+      "transfer_delta_pct": 49.2,
+      "mem_idle_baseline": 631.4,
+      "mem_idle_ext": 1595.2,
+      "mem_idle_delta": 963.8,
+      "mem_loaded_baseline": 3680.4,
+      "mem_loaded_ext": 3555.4,
+      "mem_loaded_delta": -125.0,
+      "speedometer_baseline": 15.1,
+      "speedometer_ext": 12.7,
+      "test_sites": {
+        "adblock-tester.com": {
+          "baseline": 46,
+          "ext": 91,
+          "raw": "91"
+        },
+        "AdBlock Tester (turtlecute)": {
+          "baseline": 6.2,
+          "ext": 60,
+          "raw": "Total: 130 | 78 blocked | 52 not blocked | Cosmetic Filter | Static Ad | Dynamic Ad | Why does the Cosmetic Filter test fail? | Ad Scripts Loading | ads.js | pagead.js | Why does the Ad Script Loading test fail? | Ad networks | Amazon | adtago.s3.amazonaws.com | analyticsengine.s3.amazonaws.com | an"
+        },
+        "Super Adblock Test": {
+          "baseline": 11,
+          "ext": 64,
+          "raw": "64"
+        },
+        "Blockify Ad-Blocker Test": {
+          "baseline": 33,
+          "ext": 84,
+          "raw": "At 84%, you have solid protection but some specialized trackers are bypassing your filters. Fine-tuning can get you to excellent protection."
+        }
+      }
+    },
+    {
+      "id": "wblock",
+      "name": "wBlock",
+      "safari_version": "27.2",
+      "macos": "26.7.2",
+      "active_normal": [
+        16,
+        25
+      ],
+      "active_webdriver": [
+        24,
+        25
+      ],
+      "blocking_source": "WebDriver",
+      "network_blocked": 24,
+      "network_reachable": 25,
+      "network_block_pct": 96,
+      "cosmetic_hidden": 0,
+      "cosmetic_total": 10,
+      "cosmetic_pct": 0,
+      "no_breakage": true,
+      "missed": [
+        "https://www.googletagservices.com/tag/js/gpt.js"
+      ],
+      "load_baseline": 902.0,
+      "load_ext": 790.0,
+      "sites_compared": 5,
+      "ads_baseline": 43.5,
+      "ads_ext": 5.0,
+      "requests_baseline": 202.5,
+      "requests_ext": 112.0,
+      "transfer_baseline": 201.5,
+      "transfer_ext": 216.0,
+      "visible_ads_baseline": 10,
+      "visible_ads_ext": 9,
+      "load_delta_pct": -12.4,
+      "ads_reduction_pct": 88.5,
+      "visible_ads_reduction_pct": 10.0,
+      "transfer_delta_pct": 7.2,
+      "mem_idle_baseline": 634.3,
+      "mem_idle_ext": 1097.0,
+      "mem_idle_delta": 462.7,
+      "mem_loaded_baseline": 3126.8,
+      "mem_loaded_ext": 3931.0,
+      "mem_loaded_delta": 804.2,
+      "speedometer_baseline": 10.2,
+      "speedometer_ext": 13.9,
+      "test_sites": {
+        "adblock-tester.com": {
+          "baseline": 41,
+          "ext": 100,
+          "raw": "100"
+        },
+        "AdBlock Tester (turtlecute)": {
+          "baseline": 6.2,
+          "ext": null,
+          "raw": null
+        },
+        "Super Adblock Test": {
+          "baseline": 12,
+          "ext": 80,
+          "raw": "80"
+        },
+        "Blockify Ad-Blocker Test": {
+          "baseline": 33,
+          "ext": 90,
+          "raw": "90%"
+        }
+      }
+    }
+  ]
+}
