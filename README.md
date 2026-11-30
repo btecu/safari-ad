@@ -7,7 +7,7 @@ they break pages.
 ## Results
 
 <!-- RESULTS:START -->
-_Last run: 2026-11-23 · Safari 27.2 · macOS 26.7.2 · GitHub-hosted runner. Deltas compare each blocker with a no-blocker baseline measured on the same runner._
+_Last run: 2026-11-30 · Safari 27.2 · macOS 26.7.2 · GitHub-hosted runner. Deltas compare each blocker with a no-blocker baseline measured on the same runner._
 
 ### Was the blocker active?
 
@@ -16,7 +16,7 @@ Test-page requests blocked in a normal Safari window and in a WebDriver (automat
 | Extension | Normal window | WebDriver window |
 |---|---|---|
 | **uBlock Origin Lite** | 0/25 | 25/25 |
-| **wBlock** | 16/25 | 24/25 |
+| **wBlock** | 0/25 | 3/25 |
 
 ### Ad blocking
 
@@ -24,8 +24,8 @@ Real-site columns are medians across the sites in `harness/sites.json`, without 
 
 | Extension | Ad/tracker requests blocked (test page) | Ad requests per page (real sites) | Visible ads per page (real sites) | Generic hiding rules (test page) | Nothing broken |
 |---|---|---|---|---|---|
-| **uBlock Origin Lite** | 100% (25/25) | 62.5 → 1.5 (97.6% fewer) | 10.5 → 2 (81% fewer) | 0/10 | ✅ |
-| **wBlock** | 96% (24/25) | 43.5 → 5 (88.5% fewer) | 10 → 9 (10% fewer) | 0/10 | ✅ |
+| **uBlock Origin Lite** | 100% (25/25) | 60.5 → 1.5 (97.5% fewer) | 10.5 → 2 (81% fewer) | 0/10 | ✅ |
+| **wBlock** | 12% (3/25) | 55 → 40 (27.3% fewer) | 9 → 8 (11.1% fewer) | 0/10 | ✅ |
 
 _Generic hiding rules hide ad-like elements on any site. Some blockers only use them in a non-default mode (uBlock Origin Lite: "Complete"), so 0 there is expected with default settings. Visible ads on real sites is the better measure of hidden ads._
 
@@ -35,38 +35,38 @@ _Scores are read from each page's text after the test finishes (best effort; see
 
 | Test site | No blocker | uBlock Origin Lite | wBlock |
 |---|---|---|---|
-| AdBlock Tester (turtlecute) | 6.2% | 60% | — |
-| Blockify Ad-Blocker Test | 33% | 84% | 90% |
-| Super Adblock Test | 11% | 64% | 80% |
-| adblock-tester.com | 46% | 91% | 100% |
+| AdBlock Tester (turtlecute) | 6.2% | 60% | 6.2% |
+| Blockify Ad-Blocker Test | 33% | 83% | 36% |
+| Super Adblock Test | 12% | 64% | 11% |
+| adblock-tester.com | 41% | 91% | 46% |
 
 ### Speed
 
 | Extension | Median page load (none → with blocker) | Change | Data transferred | Speedometer 3.1 (none → with blocker) |
 |---|---|---|---|---|
-| **uBlock Origin Lite** | 661 ms → 620 ms | -6.2% | +49.2% | 15.1 → 12.7 |
-| **wBlock** | 902 ms → 790 ms | -12.4% | +7.2% | 10.2 → 13.9 |
+| **uBlock Origin Lite** | 626 ms → 528 ms | -15.5% | +78.8% | 16.5 → 16.3 |
+| **wBlock** | 608 ms → 924 ms | +52% | +0% | 13.3 → 13.8 |
 
 ### Memory (Safari + WebKit + extension processes)
 
 | Extension | Idle | Δ idle | 6 sites open | Δ with sites open |
 |---|---|---|---|---|
-| **uBlock Origin Lite** | 1595 MB | +964 MB | 3555 MB | -125 MB |
-| **wBlock** | 1097 MB | +463 MB | 3931 MB | +804 MB |
+| **uBlock Origin Lite** | 1584 MB | +968 MB | 3401 MB | -63.2 MB |
+| **wBlock** | 1048 MB | +613 MB | 3424 MB | -278 MB |
 
 ```mermaid
 xychart-beta
   title "Ad/tracker requests blocked (%)"
   x-axis ["uBlock Origin Lite", "wBlock"]
   y-axis "%" 0 --> 100
-  bar [100, 96]
+  bar [100, 12]
 ```
 
 ```mermaid
 xychart-beta
   title "Median page load time (ms, lower is better)"
   x-axis ["No blocker", "uBlock Origin Lite", "wBlock"]
-  bar [782, 620, 790]
+  bar [617, 528, 924]
 ```
 
 <details><summary>Screenshots (normal Safari window)</summary>
@@ -84,7 +84,7 @@ xychart-beta
 
 <details><summary>Test requests that weren't blocked</summary>
 
-- **wBlock**: `www.googletagservices.com`
+- **wBlock**: `pagead2.googlesyndication.com`, `static.doubleclick.net`, `www.google-analytics.com`, `www.googletagmanager.com`, `connect.facebook.net`, `static.ads-twitter.com`, `c.amazon-adsystem.com`, `cdn.taboola.com`, `widgets.outbrain.com`, `acdn.adnxs.com`, `bat.bing.com`, `snap.licdn.com`, `static.hotjar.com`, `cdn.mxpnl.com`, `sb.scorecardresearch.com`, `www.clarity.ms`, `static.criteo.net`, `ads.pubmatic.com`, `secure.quantserve.com`, `js-agent.newrelic.com`, `s.pinimg.com`, `analytics.tiktok.com`
 
 </details>
 <!-- RESULTS:END -->

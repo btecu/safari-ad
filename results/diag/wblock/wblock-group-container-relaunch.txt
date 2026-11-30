@@ -1,0 +1,26 @@
+total 39200
+drwx------@ 25 runner  staff      800 Nov 30 18:15 .
+drwx------  84 runner  staff     2688 Nov 30 17:56 ..
+-rw-r--r--   1 runner  staff      612 Nov 30 17:56 .com.apple.containermanagerd.metadata.plist
+-rw-------@  1 runner  staff        0 Nov 30 17:58 .pending-filter-update-revisions.json.lock
+-rw-------@  1 runner  staff        0 Nov 30 18:08 .rules_privacy_macos.base.json.lock
+-rw-r--r--@  1 runner  staff   136120 Nov 30 17:58 Actually Legitimate URL Shortener Tool.txt
+-rw-r--r--@  1 runner  staff  2906398 Nov 30 17:58 AdGuard Base Filter.txt
+-rw-r--r--@  1 runner  staff   975069 Nov 30 17:58 AdGuard Cookie Notices.txt
+-rw-r--r--@  1 runner  staff  3314054 Nov 30 17:58 AdGuard Tracking Protection Filter.txt
+-rw-r--r--@  1 runner  staff   107522 Nov 30 17:58 AdGuard URL Tracking Protection Filter.txt
+-rw-r--r--@  1 runner  staff     1027 Nov 30 18:14 auto_update.log
+-rw-------@  1 runner  staff        0 Nov 30 17:58 auto-update.run.lock
+-rw-r--r--@  1 runner  staff        2 Nov 30 18:15 blocked_count_dnr_rules.json
+-rw-r--r--@  1 runner  staff  5089223 Nov 30 17:58 dnr-extraction-cache.json
+-rw-------@  1 runner  staff        0 Nov 30 17:56 filter-update-popup.lock
+drwx------   6 runner  staff      192 Nov 30 17:56 Library
+-rw-r--r--@  1 runner  staff     3671 Nov 30 17:58 pending-filter-update-revisions.json
+-rw-r--r--@  1 runner  staff    70138 Nov 30 17:58 Peter Lowe's Blocklist.txt
+drwxr-xr-x@  5 runner  staff      160 Nov 30 18:14 ProtobufData
+-rw-r--r--@  1 runner  staff        0 Nov 30 18:15 redirect_carveouts.txt
+-rw-r--r--@  1 runner  staff  1365636 Nov 30 18:15 removeparam_dnr_rules.json
+-rw-r--r--@  1 runner  staff  6055448 Nov 30 18:08 rules_privacy_macos.base.json
+-rw-r--r--@  1 runner  staff        5 Nov 30 18:08 rules_privacy_macos.base.json.count
+drwxr-xr-x@  3 runner  staff       96 Nov 30 17:57 userscripts
+-rw-r--r--@  1 runner  staff     1525 Nov 30 17:58 wBlock Ad and Tracking Hosts.txt
