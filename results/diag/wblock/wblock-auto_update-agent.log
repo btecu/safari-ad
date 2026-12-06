@@ -1,8 +1,0 @@
-[2026-11-30T17:57:00Z] telemetry event=run_skip reason=already_running trigger=BecomeActive
-[2026-11-30T17:57:00Z] telemetry event=run_skip reason=onboarding_incomplete trigger=AppLaunch
-[2026-11-30T17:57:04Z] telemetry event=run_skip reason=onboarding_incomplete trigger=XPCService
-[2026-11-30T18:08:02Z] Auto-update started: trigger=XPCService, forced=false, intervalHours=6.0
-[2026-11-30T18:08:02Z] telemetry event=run_start forced=false interval_hours=6.0 trigger=XPCService
-[2026-11-30T18:08:02Z] Prepared removeparam DNR rules: generated=5917 source=5678 exceptions=133 skipped=200 truncated=0
-[2026-11-30T18:12:05Z] Cleared previous auto-update marker after acquiring kernel lease
-[2026-11-30T18:12:05Z] telemetry event=run_skip reason=throttled_legacy_interval remaining_seconds=21356 trigger=XPCService

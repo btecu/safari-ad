@@ -7,7 +7,7 @@ they break pages.
 ## Results
 
 <!-- RESULTS:START -->
-_Last run: 2026-11-30 · Safari 27.2 · macOS 26.7.2 · GitHub-hosted runner. Deltas compare each blocker with a no-blocker baseline measured on the same runner._
+_Last run: 2026-12-06 · Safari 27.2 · macOS 26.7.2 · GitHub-hosted runner. Deltas compare each blocker with a no-blocker baseline measured on the same runner._
 
 ### Was the blocker active?
 
@@ -16,7 +16,7 @@ Test-page requests blocked in a normal Safari window and in a WebDriver (automat
 | Extension | Normal window | WebDriver window |
 |---|---|---|
 | **uBlock Origin Lite** | 0/25 | 25/25 |
-| **wBlock** | 0/25 | 3/25 |
+| **wBlock** | 2/25 | 25/25 |
 
 ### Ad blocking
 
@@ -24,8 +24,8 @@ Real-site columns are medians across the sites in `harness/sites.json`, without 
 
 | Extension | Ad/tracker requests blocked (test page) | Ad requests per page (real sites) | Visible ads per page (real sites) | Generic hiding rules (test page) | Nothing broken |
 |---|---|---|---|---|---|
-| **uBlock Origin Lite** | 100% (25/25) | 60.5 → 1.5 (97.5% fewer) | 10.5 → 2 (81% fewer) | 0/10 | ✅ |
-| **wBlock** | 12% (3/25) | 55 → 40 (27.3% fewer) | 9 → 8 (11.1% fewer) | 0/10 | ✅ |
+| **uBlock Origin Lite** | 100% (25/25) | 71 → 1.5 (97.9% fewer) | 11.5 → 2.5 (78.3% fewer) | 0/10 | ✅ |
+| **wBlock** | 100% (25/25) | 55 → 2 (96.4% fewer) | 11 → 10 (9.1% fewer) | 0/10 | ✅ |
 
 _Generic hiding rules hide ad-like elements on any site. Some blockers only use them in a non-default mode (uBlock Origin Lite: "Complete"), so 0 there is expected with default settings. Visible ads on real sites is the better measure of hidden ads._
 
@@ -35,38 +35,38 @@ _Scores are read from each page's text after the test finishes (best effort; see
 
 | Test site | No blocker | uBlock Origin Lite | wBlock |
 |---|---|---|---|
-| AdBlock Tester (turtlecute) | 6.2% | 60% | 6.2% |
-| Blockify Ad-Blocker Test | 33% | 83% | 36% |
-| Super Adblock Test | 12% | 64% | 11% |
-| adblock-tester.com | 41% | 91% | 46% |
+| AdBlock Tester (turtlecute) | 6.2% | 60% | — |
+| Blockify Ad-Blocker Test | 33% | 84% | 84% |
+| Super Adblock Test | 12% | 64% | 75% |
+| adblock-tester.com | 41% | 91% | 100% |
 
 ### Speed
 
 | Extension | Median page load (none → with blocker) | Change | Data transferred | Speedometer 3.1 (none → with blocker) |
 |---|---|---|---|---|
-| **uBlock Origin Lite** | 626 ms → 528 ms | -15.5% | +78.8% | 16.5 → 16.3 |
-| **wBlock** | 608 ms → 924 ms | +52% | +0% | 13.3 → 13.8 |
+| **uBlock Origin Lite** | 1026 ms → 836 ms | -18.5% | -11.6% | 12.3 → 12.3 |
+| **wBlock** | 1755 ms → 821 ms | -53.2% | -4.7% | 15 → 14.9 |
 
 ### Memory (Safari + WebKit + extension processes)
 
 | Extension | Idle | Δ idle | 6 sites open | Δ with sites open |
 |---|---|---|---|---|
-| **uBlock Origin Lite** | 1584 MB | +968 MB | 3401 MB | -63.2 MB |
-| **wBlock** | 1048 MB | +613 MB | 3424 MB | -278 MB |
+| **uBlock Origin Lite** | 1595 MB | +1082 MB | 3061 MB | -974 MB |
+| **wBlock** | 1335 MB | +821 MB | 4177 MB | +846 MB |
 
 ```mermaid
 xychart-beta
   title "Ad/tracker requests blocked (%)"
   x-axis ["uBlock Origin Lite", "wBlock"]
   y-axis "%" 0 --> 100
-  bar [100, 12]
+  bar [100, 100]
 ```
 
 ```mermaid
 xychart-beta
   title "Median page load time (ms, lower is better)"
   x-axis ["No blocker", "uBlock Origin Lite", "wBlock"]
-  bar [617, 528, 924]
+  bar [1391, 836, 821]
 ```
 
 <details><summary>Screenshots (normal Safari window)</summary>
@@ -79,12 +79,6 @@ xychart-beta
 | `fixture` | <img src="results/screenshots/baseline/fixture.jpg" width="260"> | <img src="results/screenshots/ublock-origin-lite/fixture.jpg" width="260"> | <img src="results/screenshots/wblock/fixture.jpg" width="260"> |
 | `getblockify-com-adblock-test` | <img src="results/screenshots/baseline/getblockify-com-adblock-test.jpg" width="260"> | <img src="results/screenshots/ublock-origin-lite/getblockify-com-adblock-test.jpg" width="260"> | <img src="results/screenshots/wblock/getblockify-com-adblock-test.jpg" width="260"> |
 | `superadblocktest-com` | <img src="results/screenshots/baseline/superadblocktest-com.jpg" width="260"> | <img src="results/screenshots/ublock-origin-lite/superadblocktest-com.jpg" width="260"> | <img src="results/screenshots/wblock/superadblocktest-com.jpg" width="260"> |
-
-</details>
-
-<details><summary>Test requests that weren't blocked</summary>
-
-- **wBlock**: `pagead2.googlesyndication.com`, `static.doubleclick.net`, `www.google-analytics.com`, `www.googletagmanager.com`, `connect.facebook.net`, `static.ads-twitter.com`, `c.amazon-adsystem.com`, `cdn.taboola.com`, `widgets.outbrain.com`, `acdn.adnxs.com`, `bat.bing.com`, `snap.licdn.com`, `static.hotjar.com`, `cdn.mxpnl.com`, `sb.scorecardresearch.com`, `www.clarity.ms`, `static.criteo.net`, `ads.pubmatic.com`, `secure.quantserve.com`, `js-agent.newrelic.com`, `s.pinimg.com`, `analytics.tiktok.com`
 
 </details>
 <!-- RESULTS:END -->

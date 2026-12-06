@@ -1,7 +1,7 @@
-+    skula.wBlock.wBlock-Privacy(3.2.2)
++    skula.wBlock.wBlock-Privacy(4.0.0)
 	            Path = /Applications/wBlock.app/Contents/PlugIns/wBlock Privacy.appex
-	            UUID = 7E8E62AA-045D-496F-9B72-CA36AD5E719A
-	       Timestamp = 2026-11-30 17:56:37 +0000
+	            UUID = B8921917-A3BF-4C91-9105-B2EC0AA0EC8E
+	       Timestamp = 2026-12-06 02:22:22 +0000
 	             SDK = com.apple.Safari.content-blocker
 	   Parent Bundle = /Applications/wBlock.app
 	    Display Name = wBlock 2
@@ -9,32 +9,10 @@
 	     Parent Name = wBlock
 	        Platform = macOS
 
-+    skula.wBlock.wBlock-Ads(3.2.2)
-	            Path = /Applications/wBlock.app/Contents/PlugIns/wBlock Ads.appex
-	            UUID = 55BB6B3D-BED7-4721-8B37-EB6B859F6E3F
-	       Timestamp = 2026-11-30 17:56:37 +0000
-	             SDK = com.apple.Safari.content-blocker
-	   Parent Bundle = /Applications/wBlock.app
-	    Display Name = wBlock 1
-	      Short Name = wBlock 1
-	     Parent Name = wBlock
-	        Platform = macOS
-
-+    skula.wBlock.wBlock-Security(3.2.2)
-	            Path = /Applications/wBlock.app/Contents/PlugIns/wBlock Security.appex
-	            UUID = EFAC6981-653E-4369-89AF-BBB21734A6B0
-	       Timestamp = 2026-11-30 17:56:38 +0000
-	             SDK = com.apple.Safari.content-blocker
-	   Parent Bundle = /Applications/wBlock.app
-	    Display Name = wBlock 3
-	      Short Name = wBlock 3
-	     Parent Name = wBlock
-	        Platform = macOS
-
-+    skula.wBlock.wBlock-Custom(3.2.2)
++    skula.wBlock.wBlock-Custom(4.0.0)
 	            Path = /Applications/wBlock.app/Contents/PlugIns/wBlock Custom.appex
-	            UUID = 732FBAF6-8BC6-41F2-A2DE-DACD6236287D
-	       Timestamp = 2026-11-30 17:56:37 +0000
+	            UUID = 0946E382-CA8D-46CD-A9AA-7298885CCB2F
+	       Timestamp = 2026-12-06 02:22:22 +0000
 	             SDK = com.apple.Safari.content-blocker
 	   Parent Bundle = /Applications/wBlock.app
 	    Display Name = wBlock 5
@@ -42,14 +20,36 @@
 	     Parent Name = wBlock
 	        Platform = macOS
 
-+    skula.wBlock.wBlock-Foreign(3.2.2)
++    skula.wBlock.wBlock-Security(4.0.0)
+	            Path = /Applications/wBlock.app/Contents/PlugIns/wBlock Security.appex
+	            UUID = 02E6A8E4-42AD-4AC4-AE60-3805AF2CE994
+	       Timestamp = 2026-12-06 02:22:22 +0000
+	             SDK = com.apple.Safari.content-blocker
+	   Parent Bundle = /Applications/wBlock.app
+	    Display Name = wBlock 3
+	      Short Name = wBlock 3
+	     Parent Name = wBlock
+	        Platform = macOS
+
++    skula.wBlock.wBlock-Foreign(4.0.0)
 	            Path = /Applications/wBlock.app/Contents/PlugIns/wBlock Foreign.appex
-	            UUID = 2FD38F73-BCAB-43FE-A827-30CD04EE4E40
-	       Timestamp = 2026-11-30 17:56:37 +0000
+	            UUID = 7CBFE647-F321-41BA-A75F-16562FBED294
+	       Timestamp = 2026-12-06 02:22:22 +0000
 	             SDK = com.apple.Safari.content-blocker
 	   Parent Bundle = /Applications/wBlock.app
 	    Display Name = wBlock 4
 	      Short Name = wBlock 4
+	     Parent Name = wBlock
+	        Platform = macOS
+
++    skula.wBlock.wBlock-Ads(4.0.0)
+	            Path = /Applications/wBlock.app/Contents/PlugIns/wBlock Ads.appex
+	            UUID = FF2EFF75-5472-4DF2-A938-F74BE94666FD
+	       Timestamp = 2026-12-06 02:22:22 +0000
+	             SDK = com.apple.Safari.content-blocker
+	   Parent Bundle = /Applications/wBlock.app
+	    Display Name = wBlock 1
+	      Short Name = wBlock 1
 	     Parent Name = wBlock
 	        Platform = macOS
 
