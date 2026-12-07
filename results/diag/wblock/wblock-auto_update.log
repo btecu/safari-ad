@@ -1,2 +1,2 @@
-[2026-12-06T02:22:17Z] telemetry event=run_skip reason=onboarding_incomplete trigger=AppLaunch
-[2026-12-06T02:22:19Z] telemetry event=run_skip reason=onboarding_incomplete trigger=XPCService
+[2026-12-07T17:56:15Z] telemetry event=run_skip reason=onboarding_incomplete trigger=AppLaunch
+[2026-12-07T17:56:17Z] telemetry event=run_skip reason=onboarding_incomplete trigger=XPCService
