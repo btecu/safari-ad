@@ -1,0 +1,141 @@
+{
+  "generated": "2026-12-15",
+  "results": [
+    {
+      "id": "ublock-origin-lite",
+      "name": "uBlock Origin Lite",
+      "safari_version": "27.2",
+      "macos": "26.7.3",
+      "active_normal": [
+        0,
+        25
+      ],
+      "active_webdriver": [
+        25,
+        25
+      ],
+      "blocking_source": "WebDriver",
+      "network_blocked": 25,
+      "network_reachable": 25,
+      "network_block_pct": 100,
+      "cosmetic_hidden": 0,
+      "cosmetic_total": 10,
+      "cosmetic_pct": 0,
+      "no_breakage": true,
+      "missed": [],
+      "load_baseline": 872.5,
+      "load_ext": 607.0,
+      "sites_compared": 2,
+      "ads_baseline": 79.0,
+      "ads_ext": 1.5,
+      "requests_baseline": 189.0,
+      "requests_ext": 98.0,
+      "transfer_baseline": 172.0,
+      "transfer_ext": 155.0,
+      "visible_ads_baseline": 10.5,
+      "visible_ads_ext": 2.5,
+      "load_delta_pct": -30.4,
+      "ads_reduction_pct": 98.1,
+      "visible_ads_reduction_pct": 76.2,
+      "transfer_delta_pct": -9.9,
+      "mem_idle_baseline": 515.4,
+      "mem_idle_ext": 1611.0,
+      "mem_idle_delta": 1095.6,
+      "mem_loaded_baseline": 3098.1,
+      "mem_loaded_ext": 3612.1,
+      "mem_loaded_delta": 514.0,
+      "speedometer_baseline": 17.5,
+      "speedometer_ext": 17.5,
+      "test_sites": {
+        "adblock-tester.com": {
+          "baseline": 35,
+          "ext": 91,
+          "raw": "91"
+        },
+        "AdBlock Tester (turtlecute)": {
+          "baseline": 7.7,
+          "ext": 61.5,
+          "raw": "Total: 130 | 80 blocked | 50 not blocked | Cosmetic Filter | Static Ad | Dynamic Ad | Why does the Cosmetic Filter test fail? | Ad Scripts Loading | ads.js | pagead.js | Why does the Ad Script Loading test fail? | Ad networks | Amazon | adtago.s3.amazonaws.com | analyticsengine.s3.amazonaws.com | an"
+        },
+        "Super Adblock Test": {
+          "baseline": 12,
+          "ext": 65,
+          "raw": "65"
+        },
+        "Blockify Ad-Blocker Test": {
+          "baseline": 33,
+          "ext": 84,
+          "raw": "At 84%, you have solid protection but some specialized trackers are bypassing your filters. Fine-tuning can get you to excellent protection."
+        }
+      }
+    },
+    {
+      "id": "wblock",
+      "name": "wBlock",
+      "safari_version": "27.2",
+      "macos": "26.7.3",
+      "active_normal": [
+        2,
+        25
+      ],
+      "active_webdriver": [
+        25,
+        25
+      ],
+      "blocking_source": "WebDriver",
+      "network_blocked": 25,
+      "network_reachable": 25,
+      "network_block_pct": 100,
+      "cosmetic_hidden": 0,
+      "cosmetic_total": 10,
+      "cosmetic_pct": 0,
+      "no_breakage": true,
+      "missed": [],
+      "load_baseline": 625.0,
+      "load_ext": 951.0,
+      "sites_compared": 3,
+      "ads_baseline": 56,
+      "ads_ext": 2,
+      "requests_baseline": 193.5,
+      "requests_ext": 97.5,
+      "transfer_baseline": 237.0,
+      "transfer_ext": 155.5,
+      "visible_ads_baseline": 10,
+      "visible_ads_ext": 10,
+      "load_delta_pct": 52.2,
+      "ads_reduction_pct": 96.4,
+      "visible_ads_reduction_pct": -0.0,
+      "transfer_delta_pct": -34.4,
+      "mem_idle_baseline": 634.2,
+      "mem_idle_ext": 1147.9,
+      "mem_idle_delta": 513.7,
+      "mem_loaded_baseline": 3967.5,
+      "mem_loaded_ext": 4076.4,
+      "mem_loaded_delta": 108.9,
+      "speedometer_baseline": 11.6,
+      "speedometer_ext": 15.4,
+      "test_sites": {
+        "adblock-tester.com": {
+          "baseline": 35,
+          "ext": 100,
+          "raw": "100"
+        },
+        "AdBlock Tester (turtlecute)": {
+          "baseline": 7.7,
+          "ext": null,
+          "raw": null
+        },
+        "Super Adblock Test": {
+          "baseline": 12,
+          "ext": 75,
+          "raw": "75"
+        },
+        "Blockify Ad-Blocker Test": {
+          "baseline": 33,
+          "ext": 82,
+          "raw": "At 82%, you have solid protection but some specialized trackers are bypassing your filters. Fine-tuning can get you to excellent protection."
+        }
+      }
+    }
+  ]
+}

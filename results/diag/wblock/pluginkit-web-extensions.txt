@@ -1,7 +1,7 @@
 +    skula.wBlock.wBlock-Scripts(4.0.0)
 	            Path = /Applications/wBlock.app/Contents/PlugIns/wBlock Scripts.appex
-	            UUID = 7017F279-B821-4A29-9450-34F4C5B270BB
-	       Timestamp = 2026-12-07 17:56:19 +0000
+	            UUID = EF0843F4-C7ED-436B-AEFD-D2D6CF52672B
+	       Timestamp = 2026-12-15 00:01:05 +0000
 	             SDK = com.apple.Safari.web-extension
 	   Parent Bundle = /Applications/wBlock.app
 	    Display Name = wBlock Scripts

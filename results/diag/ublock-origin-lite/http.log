@@ -1,9 +1,9 @@
-127.0.0.1 - - [07/Dec/2026 17:40:27] "GET /fixtures/adtest.html?report=normal-baseline HTTP/1.1" 200 -
-127.0.0.1 - - [07/Dec/2026 17:40:30] code 404, message File not found
-127.0.0.1 - - [07/Dec/2026 17:40:30] "GET /favicon.ico HTTP/1.1" 404 -
-127.0.0.1 - - [07/Dec/2026 17:40:31] "POST /report?name=normal-baseline HTTP/1.1" 204 -
-127.0.0.1 - - [07/Dec/2026 17:41:19] "GET /fixtures/adtest.html HTTP/1.1" 200 -
-127.0.0.1 - - [07/Dec/2026 17:53:17] "GET /fixtures/adtest.html HTTP/1.1" 200 -
-127.0.0.1 - - [07/Dec/2026 17:54:00] "GET /fixtures/adtest.html?report=normal-extension HTTP/1.1" 200 -
-127.0.0.1 - - [07/Dec/2026 17:54:03] "POST /report?name=normal-extension HTTP/1.1" 204 -
-127.0.0.1 - - [07/Dec/2026 17:54:50] "GET /fixtures/adtest.html HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 23:44:04] "GET /fixtures/adtest.html?report=normal-baseline HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 23:44:07] code 404, message File not found
+127.0.0.1 - - [14/Dec/2026 23:44:07] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [14/Dec/2026 23:44:08] "POST /report?name=normal-baseline HTTP/1.1" 204 -
+127.0.0.1 - - [14/Dec/2026 23:44:54] "GET /fixtures/adtest.html HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 23:58:23] "GET /fixtures/adtest.html HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 23:59:03] "GET /fixtures/adtest.html?report=normal-extension HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 23:59:06] "POST /report?name=normal-extension HTTP/1.1" 204 -
+127.0.0.1 - - [14/Dec/2026 23:59:47] "GET /fixtures/adtest.html HTTP/1.1" 200 -

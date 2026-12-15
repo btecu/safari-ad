@@ -1,57 +1,57 @@
-total 79776
-drwx------@ 56 runner  staff      1792 Dec  7 17:56 .
-drwx------  83 runner  staff      2656 Dec  7 17:53 ..
--rw-------@  1 runner  staff         0 Dec  7 17:56 .auto_update.log.lock
--rw-r--r--   1 runner  staff       612 Dec  7 17:53 .com.apple.containermanagerd.metadata.plist
--rw-------@  1 runner  staff         0 Dec  7 17:56 .pending-filter-update-revisions.json.lock
--rw-------@  1 runner  staff         0 Dec  7 17:56 .remove-param-dnr-rules.lock
--rw-------@  1 runner  staff         0 Dec  7 17:56 .rules_ads_macos.json.lock
--rw-------@  1 runner  staff         0 Dec  7 17:56 .rules_privacy_macos.json.lock
--rw-------@  1 runner  staff         0 Dec  7 17:56 .rules_security_annoyances_macos.json.lock
--rw-r--r--@  1 runner  staff    306339 Dec  7 17:56 Actually Legitimate URL Shortener Tool.txt
--rw-r--r--@  1 runner  staff        90 Dec  7 17:56 Actually Legitimate URL Shortener Tool.txt.normalized-sha256
--rw-r--r--@  1 runner  staff   1485104 Dec  7 17:56 AdGuard Cookie Notices.txt
--rw-r--r--@  1 runner  staff        91 Dec  7 17:56 AdGuard Cookie Notices.txt.normalized-sha256
--rw-r--r--@  1 runner  staff    182515 Dec  7 17:56 AdGuard URL Tracking Protection Filter.txt
--rw-r--r--@  1 runner  staff        90 Dec  7 17:56 AdGuard URL Tracking Protection Filter.txt.normalized-sha256
--rw-r--r--@  1 runner  staff       191 Dec  7 17:56 auto_update.log
--rw-------@  1 runner  staff         0 Dec  7 17:56 auto-update.run.lock
--rw-r--r--@  1 runner  staff         2 Dec  7 17:56 blocked_count_dnr_rules.json
--rw-r--r--@  1 runner  staff   2137409 Dec  7 17:56 diff-baseline-EasyList.txt
--rw-r--r--@  1 runner  staff   1516654 Dec  7 17:56 diff-baseline-EasyPrivacy.txt
--rw-r--r--@  1 runner  staff   1934386 Dec  7 17:56 diff-baseline-uBlock filters – Ads.txt
--rw-r--r--@  1 runner  staff    164442 Dec  7 17:56 diff-baseline-uBlock filters – Badware risks.txt
--rw-r--r--@  1 runner  staff    140991 Dec  7 17:56 diff-baseline-uBlock filters – Privacy.txt
--rw-r--r--@  1 runner  staff     72301 Dec  7 17:56 diff-baseline-uBlock filters – Quick fixes.txt
--rw-r--r--@  1 runner  staff    178907 Dec  7 17:56 diff-baseline-uBlock filters – Unbreak.txt
--rw-r--r--@  1 runner  staff    774867 Dec  7 17:56 dnr-extraction-cache.json
--rw-r--r--@  1 runner  staff    163004 Dec  7 17:56 dnr-generation-state.json
--rw-r--r--@  1 runner  staff   2137409 Dec  7 17:56 EasyList.txt
--rw-r--r--@  1 runner  staff        91 Dec  7 17:56 EasyList.txt.normalized-sha256
--rw-r--r--@  1 runner  staff   1516338 Dec  7 17:56 EasyPrivacy.txt
--rw-r--r--@  1 runner  staff        90 Dec  7 17:56 EasyPrivacy.txt.normalized-sha256
--rw-------@  1 runner  staff         0 Dec  7 17:56 filter-update-popup.lock
-drwx------   6 runner  staff       192 Dec  7 17:53 Library
--rw-r--r--@  1 runner  staff      6294 Dec  7 17:56 pending-filter-update-revisions.json
-drwxr-xr-x@  9 runner  staff       288 Dec  7 17:56 ProtobufData
--rw-r--r--@  1 runner  staff         0 Dec  7 17:56 redirect_carveouts.txt
--rw-r--r--@  1 runner  staff   2190369 Dec  7 17:56 removeparam_dnr_rules.json
--rw-r--r--@  1 runner  staff    907378 Dec  7 17:56 removeparam_page_rules.json
--rw-r--r--@  1 runner  staff  11018756 Dec  7 17:56 rules_ads_macos.json
--rw-r--r--@  1 runner  staff  10253794 Dec  7 17:56 rules_privacy_macos.json
--rw-r--r--@  1 runner  staff    911569 Dec  7 17:56 rules_security_annoyances_macos.json
--rw-r--r--@  1 runner  staff   1808874 Dec  7 17:56 uBlock filters – Ads.txt
--rw-r--r--@  1 runner  staff        91 Dec  7 17:56 uBlock filters – Ads.txt.normalized-sha256
--rw-r--r--@  1 runner  staff    163115 Dec  7 17:56 uBlock filters – Badware risks.txt
--rw-r--r--@  1 runner  staff        90 Dec  7 17:56 uBlock filters – Badware risks.txt.normalized-sha256
--rw-r--r--@  1 runner  staff    377861 Dec  7 17:56 uBlock filters – Cookie Notices.txt
--rw-r--r--@  1 runner  staff        90 Dec  7 17:56 uBlock filters – Cookie Notices.txt.normalized-sha256
--rw-r--r--@  1 runner  staff    136056 Dec  7 17:56 uBlock filters – Privacy.txt
--rw-r--r--@  1 runner  staff        90 Dec  7 17:56 uBlock filters – Privacy.txt.normalized-sha256
--rw-r--r--@  1 runner  staff     64696 Dec  7 17:56 uBlock filters – Quick fixes.txt
--rw-r--r--@  1 runner  staff        89 Dec  7 17:56 uBlock filters – Quick fixes.txt.normalized-sha256
--rw-r--r--@  1 runner  staff    176564 Dec  7 17:56 uBlock filters – Unbreak.txt
--rw-r--r--@  1 runner  staff        90 Dec  7 17:56 uBlock filters – Unbreak.txt.normalized-sha256
-drwxr-xr-x@  3 runner  staff        96 Dec  7 17:56 userscripts
--rw-r--r--@  1 runner  staff      1525 Dec  7 17:56 wBlock Ad and Tracking Hosts.txt
--rw-r--r--@  1 runner  staff        87 Dec  7 17:56 wBlock Ad and Tracking Hosts.txt.normalized-sha256
+total 79760
+drwx------@ 56 runner  staff      1792 Dec 15 00:01 .
+drwx------  84 runner  staff      2688 Dec 15 00:00 ..
+-rw-------@  1 runner  staff         0 Dec 15 00:01 .auto_update.log.lock
+-rw-r--r--   1 runner  staff       608 Dec 15 00:00 .com.apple.containermanagerd.metadata.plist
+-rw-------@  1 runner  staff         0 Dec 15 00:01 .pending-filter-update-revisions.json.lock
+-rw-------@  1 runner  staff         0 Dec 15 00:01 .remove-param-dnr-rules.lock
+-rw-------@  1 runner  staff         0 Dec 15 00:01 .rules_ads_macos.json.lock
+-rw-------@  1 runner  staff         0 Dec 15 00:01 .rules_privacy_macos.json.lock
+-rw-------@  1 runner  staff         0 Dec 15 00:01 .rules_security_annoyances_macos.json.lock
+-rw-r--r--@  1 runner  staff    306954 Dec 15 00:01 Actually Legitimate URL Shortener Tool.txt
+-rw-r--r--@  1 runner  staff        90 Dec 15 00:01 Actually Legitimate URL Shortener Tool.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff   1490611 Dec 15 00:01 AdGuard Cookie Notices.txt
+-rw-r--r--@  1 runner  staff        91 Dec 15 00:01 AdGuard Cookie Notices.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff    182519 Dec 15 00:01 AdGuard URL Tracking Protection Filter.txt
+-rw-r--r--@  1 runner  staff        90 Dec 15 00:01 AdGuard URL Tracking Protection Filter.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff       191 Dec 15 00:01 auto_update.log
+-rw-------@  1 runner  staff         0 Dec 15 00:01 auto-update.run.lock
+-rw-r--r--@  1 runner  staff         2 Dec 15 00:01 blocked_count_dnr_rules.json
+-rw-r--r--@  1 runner  staff   2130914 Dec 15 00:01 diff-baseline-EasyList.txt
+-rw-r--r--@  1 runner  staff   1518656 Dec 15 00:01 diff-baseline-EasyPrivacy.txt
+-rw-r--r--@  1 runner  staff   1940344 Dec 15 00:01 diff-baseline-uBlock filters – Ads.txt
+-rw-r--r--@  1 runner  staff    160398 Dec 15 00:01 diff-baseline-uBlock filters – Badware risks.txt
+-rw-r--r--@  1 runner  staff    141036 Dec 15 00:01 diff-baseline-uBlock filters – Privacy.txt
+-rw-r--r--@  1 runner  staff     84109 Dec 15 00:01 diff-baseline-uBlock filters – Quick fixes.txt
+-rw-r--r--@  1 runner  staff    179022 Dec 15 00:01 diff-baseline-uBlock filters – Unbreak.txt
+-rw-r--r--@  1 runner  staff    775948 Dec 15 00:01 dnr-extraction-cache.json
+-rw-r--r--@  1 runner  staff    160875 Dec 15 00:01 dnr-generation-state.json
+-rw-r--r--@  1 runner  staff   2130914 Dec 15 00:01 EasyList.txt
+-rw-r--r--@  1 runner  staff        91 Dec 15 00:01 EasyList.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff   1518340 Dec 15 00:01 EasyPrivacy.txt
+-rw-r--r--@  1 runner  staff        90 Dec 15 00:01 EasyPrivacy.txt.normalized-sha256
+-rw-------@  1 runner  staff         0 Dec 15 00:00 filter-update-popup.lock
+drwx------   6 runner  staff       192 Dec 15 00:00 Library
+-rw-r--r--@  1 runner  staff      6290 Dec 15 00:01 pending-filter-update-revisions.json
+drwxr-xr-x@  9 runner  staff       288 Dec 15 00:01 ProtobufData
+-rw-r--r--@  1 runner  staff         0 Dec 15 00:01 redirect_carveouts.txt
+-rw-r--r--@  1 runner  staff   2187657 Dec 15 00:01 removeparam_dnr_rules.json
+-rw-r--r--@  1 runner  staff    907124 Dec 15 00:01 removeparam_page_rules.json
+-rw-r--r--@  1 runner  staff  11186877 Dec 15 00:01 rules_ads_macos.json
+-rw-r--r--@  1 runner  staff  10054002 Dec 15 00:01 rules_privacy_macos.json
+-rw-r--r--@  1 runner  staff    915151 Dec 15 00:01 rules_security_annoyances_macos.json
+-rw-r--r--@  1 runner  staff   1812305 Dec 15 00:01 uBlock filters – Ads.txt
+-rw-r--r--@  1 runner  staff        90 Dec 15 00:01 uBlock filters – Ads.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff    159071 Dec 15 00:01 uBlock filters – Badware risks.txt
+-rw-r--r--@  1 runner  staff        90 Dec 15 00:01 uBlock filters – Badware risks.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff    378604 Dec 15 00:01 uBlock filters – Cookie Notices.txt
+-rw-r--r--@  1 runner  staff        90 Dec 15 00:01 uBlock filters – Cookie Notices.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff    136101 Dec 15 00:01 uBlock filters – Privacy.txt
+-rw-r--r--@  1 runner  staff        90 Dec 15 00:01 uBlock filters – Privacy.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff     76504 Dec 15 00:01 uBlock filters – Quick fixes.txt
+-rw-r--r--@  1 runner  staff        88 Dec 15 00:01 uBlock filters – Quick fixes.txt.normalized-sha256
+-rw-r--r--@  1 runner  staff    176679 Dec 15 00:01 uBlock filters – Unbreak.txt
+-rw-r--r--@  1 runner  staff        89 Dec 15 00:01 uBlock filters – Unbreak.txt.normalized-sha256
+drwxr-xr-x@  3 runner  staff        96 Dec 15 00:01 userscripts
+-rw-r--r--@  1 runner  staff      1525 Dec 15 00:01 wBlock Ad and Tracking Hosts.txt
+-rw-r--r--@  1 runner  staff        88 Dec 15 00:01 wBlock Ad and Tracking Hosts.txt.normalized-sha256
