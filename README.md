@@ -7,7 +7,7 @@ they break pages.
 ## Results
 
 <!-- RESULTS:START -->
-_Last run: 2026-12-15 · Safari 27.2 · macOS 26.7.3 · GitHub-hosted runner. Deltas compare each blocker with a no-blocker baseline measured on the same runner._
+_Last run: 2026-12-21 · Safari 27.2 · macOS 26.7.3 · GitHub-hosted runner. Deltas compare each blocker with a no-blocker baseline measured on the same runner._
 
 ### Was the blocker active?
 
@@ -15,7 +15,7 @@ Test-page requests blocked in a normal Safari window and in a WebDriver (automat
 
 | Extension | Normal window | WebDriver window |
 |---|---|---|
-| **uBlock Origin Lite** | 0/25 | 25/25 |
+| **uBlock Origin Lite** | 25/25 | 25/25 |
 | **wBlock** | 2/25 | 25/25 |
 
 ### Ad blocking
@@ -24,8 +24,8 @@ Real-site columns are medians across the sites in `harness/sites.json`, without 
 
 | Extension | Ad/tracker requests blocked (test page) | Ad requests per page (real sites) | Visible ads per page (real sites) | Generic hiding rules (test page) | Nothing broken |
 |---|---|---|---|---|---|
-| **uBlock Origin Lite** | 100% (25/25) | 79 → 1.5 (98.1% fewer) | 10.5 → 2.5 (76.2% fewer) | 0/10 | ✅ |
-| **wBlock** | 100% (25/25) | 56 → 2 (96.4% fewer) | 10 → 10 (0% fewer) | 0/10 | ✅ |
+| **uBlock Origin Lite** | 100% (25/25) | 63.5 → 1.5 (97.6% fewer) | 11 → 2.5 (77.3% fewer) | 0/10 | ✅ |
+| **wBlock** | 100% (25/25) | 56 → 2 (96.4% fewer) | 11 → 11 (0% fewer) | 0/10 | ✅ |
 
 _Generic hiding rules hide ad-like elements on any site. Some blockers only use them in a non-default mode (uBlock Origin Lite: "Complete"), so 0 there is expected with default settings. Visible ads on real sites is the better measure of hidden ads._
 
@@ -36,23 +36,23 @@ _Scores are read from each page's text after the test finishes (best effort; see
 | Test site | No blocker | uBlock Origin Lite | wBlock |
 |---|---|---|---|
 | AdBlock Tester (turtlecute) | 7.7% | 61.5% | — |
-| Blockify Ad-Blocker Test | 33% | 84% | 82% |
+| Blockify Ad-Blocker Test | 34% | 84% | 85% |
 | Super Adblock Test | 12% | 65% | 75% |
-| adblock-tester.com | 35% | 91% | 100% |
+| adblock-tester.com | 43% | 91% | 100% |
 
 ### Speed
 
 | Extension | Median page load (none → with blocker) | Change | Data transferred | Speedometer 3.1 (none → with blocker) |
 |---|---|---|---|---|
-| **uBlock Origin Lite** | 872 ms → 607 ms | -30.4% | -9.9% | 17.5 → 17.5 |
-| **wBlock** | 625 ms → 951 ms | +52.2% | -34.4% | 11.6 → 15.4 |
+| **uBlock Origin Lite** | 1014 ms → 596 ms | -41.1% | +24.5% | 14.4 → 15 |
+| **wBlock** | 632 ms → 566 ms | -10.4% | +9.5% | 15.5 → 18.1 |
 
 ### Memory (Safari + WebKit + extension processes)
 
 | Extension | Idle | Δ idle | 6 sites open | Δ with sites open |
 |---|---|---|---|---|
-| **uBlock Origin Lite** | 1611 MB | +1096 MB | 3612 MB | +514 MB |
-| **wBlock** | 1148 MB | +514 MB | 4076 MB | +109 MB |
+| **uBlock Origin Lite** | 1627 MB | +1116 MB | 3304 MB | +295 MB |
+| **wBlock** | 1268 MB | +752 MB | 3046 MB | -404 MB |
 
 ```mermaid
 xychart-beta
@@ -66,7 +66,7 @@ xychart-beta
 xychart-beta
   title "Median page load time (ms, lower is better)"
   x-axis ["No blocker", "uBlock Origin Lite", "wBlock"]
-  bar [749, 607, 951]
+  bar [822, 596, 566]
 ```
 
 <details><summary>Screenshots (normal Safari window)</summary>

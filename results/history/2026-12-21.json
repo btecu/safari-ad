@@ -1,0 +1,141 @@
+{
+  "generated": "2026-12-21",
+  "results": [
+    {
+      "id": "ublock-origin-lite",
+      "name": "uBlock Origin Lite",
+      "safari_version": "27.2",
+      "macos": "26.7.3",
+      "active_normal": [
+        25,
+        25
+      ],
+      "active_webdriver": [
+        25,
+        25
+      ],
+      "blocking_source": "normal window",
+      "network_blocked": 25,
+      "network_reachable": 25,
+      "network_block_pct": 100,
+      "cosmetic_hidden": 0,
+      "cosmetic_total": 10,
+      "cosmetic_pct": 0,
+      "no_breakage": true,
+      "missed": [],
+      "load_baseline": 1013.5,
+      "load_ext": 596.5,
+      "sites_compared": 2,
+      "ads_baseline": 63.5,
+      "ads_ext": 1.5,
+      "requests_baseline": 216.5,
+      "requests_ext": 114.5,
+      "transfer_baseline": 126.5,
+      "transfer_ext": 157.5,
+      "visible_ads_baseline": 11.0,
+      "visible_ads_ext": 2.5,
+      "load_delta_pct": -41.1,
+      "ads_reduction_pct": 97.6,
+      "visible_ads_reduction_pct": 77.3,
+      "transfer_delta_pct": 24.5,
+      "mem_idle_baseline": 510.7,
+      "mem_idle_ext": 1626.6,
+      "mem_idle_delta": 1115.9,
+      "mem_loaded_baseline": 3009.0,
+      "mem_loaded_ext": 3304.0,
+      "mem_loaded_delta": 295.0,
+      "speedometer_baseline": 14.4,
+      "speedometer_ext": 15,
+      "test_sites": {
+        "adblock-tester.com": {
+          "baseline": 43,
+          "ext": 91,
+          "raw": "91"
+        },
+        "AdBlock Tester (turtlecute)": {
+          "baseline": 7.7,
+          "ext": 61.5,
+          "raw": "Total: 130 | 80 blocked | 50 not blocked | Cosmetic Filter | Static Ad | Dynamic Ad | Why does the Cosmetic Filter test fail? | Ad Scripts Loading | ads.js | pagead.js | Why does the Ad Script Loading test fail? | Ad networks | Amazon | adtago.s3.amazonaws.com | analyticsengine.s3.amazonaws.com | an"
+        },
+        "Super Adblock Test": {
+          "baseline": 12,
+          "ext": 65,
+          "raw": "65"
+        },
+        "Blockify Ad-Blocker Test": {
+          "baseline": 34,
+          "ext": 84,
+          "raw": "At 84%, you have solid protection but some specialized trackers are bypassing your filters. Fine-tuning can get you to excellent protection."
+        }
+      }
+    },
+    {
+      "id": "wblock",
+      "name": "wBlock",
+      "safari_version": "27.2",
+      "macos": "26.7.3",
+      "active_normal": [
+        2,
+        25
+      ],
+      "active_webdriver": [
+        25,
+        25
+      ],
+      "blocking_source": "WebDriver",
+      "network_blocked": 25,
+      "network_reachable": 25,
+      "network_block_pct": 100,
+      "cosmetic_hidden": 0,
+      "cosmetic_total": 10,
+      "cosmetic_pct": 0,
+      "no_breakage": true,
+      "missed": [],
+      "load_baseline": 631.5,
+      "load_ext": 566.0,
+      "sites_compared": 3,
+      "ads_baseline": 56,
+      "ads_ext": 2,
+      "requests_baseline": 190.0,
+      "requests_ext": 93.5,
+      "transfer_baseline": 157.5,
+      "transfer_ext": 172.5,
+      "visible_ads_baseline": 11,
+      "visible_ads_ext": 11,
+      "load_delta_pct": -10.4,
+      "ads_reduction_pct": 96.4,
+      "visible_ads_reduction_pct": -0.0,
+      "transfer_delta_pct": 9.5,
+      "mem_idle_baseline": 516.3,
+      "mem_idle_ext": 1268.5,
+      "mem_idle_delta": 752.2,
+      "mem_loaded_baseline": 3450.1,
+      "mem_loaded_ext": 3046.4,
+      "mem_loaded_delta": -403.7,
+      "speedometer_baseline": 15.5,
+      "speedometer_ext": 18.1,
+      "test_sites": {
+        "adblock-tester.com": {
+          "baseline": 38,
+          "ext": 100,
+          "raw": "100"
+        },
+        "AdBlock Tester (turtlecute)": {
+          "baseline": 7.7,
+          "ext": null,
+          "raw": null
+        },
+        "Super Adblock Test": {
+          "baseline": 12,
+          "ext": 75,
+          "raw": "75"
+        },
+        "Blockify Ad-Blocker Test": {
+          "baseline": 33,
+          "ext": 85,
+          "raw": "85%"
+        }
+      }
+    }
+  ]
+}

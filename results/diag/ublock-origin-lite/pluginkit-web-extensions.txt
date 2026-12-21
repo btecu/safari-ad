@@ -1,7 +1,7 @@
 +    net.raymondhill.uBlock-Origin-Lite.Extension(2026.1127.1828)
 	            Path = /Applications/uBlock Origin Lite.app/Contents/PlugIns/uBlock Origin Lite Extension.appex
-	            UUID = 9B9BC8A5-E049-4100-B1CC-C11FA575DCA1
-	       Timestamp = 2026-12-14 23:58:28 +0000
+	            UUID = AE2CE50C-995C-4EEC-86F9-A6C1B7C45C2C
+	       Timestamp = 2026-12-21 13:56:09 +0000
 	             SDK = com.apple.Safari.web-extension
 	   Parent Bundle = /Applications/uBlock Origin Lite.app
 	    Display Name = uBlock Origin Lite Extension
